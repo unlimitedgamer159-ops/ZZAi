@@ -1,0 +1,7 @@
+{
+  "name": "ZZ ai",
+  "description": "A voice-first AI operating system (Voice OS) for intelligent automation and multi-role assistance.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
